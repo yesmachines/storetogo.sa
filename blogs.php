@@ -102,6 +102,8 @@
         <div class="col-md-9 col-sm-12 col-xs-12">
 
           <div class="row justify-content-flex-start"> 
+ 
+          <!-- Blog Post 1  -->
                         <div class="col-md-4 col-sm-6 col-xs-12">
                           <a href="./blogs/how-a-van-racking-system-can-help-your-saudi-arabian-business-a-complete-guide.php"> 
                             <figure>
@@ -111,6 +113,19 @@
                             <h3> How a Van Racking System Can Help Your Saudi Arabian Business: A Complete Guide </h3>
                           </a>
                         </div>  
+          <!-- Blog Post 1  -->
+ 
+          <!-- Blog Post 2  -->
+                        <div class="col-md-4 col-sm-6 col-xs-12">
+                          <a href="./blogs/benefits-of-converting-van-to-van-racking-system.php"> 
+                            <figure>
+                              <img src="./images/blog/benefits-of-converting-van-to-van-racking-system.webp" 
+                                   alt="blog image" class="img-responsive">
+                            </figure>
+                            <h3> What are the benefits of converting your van to a van racking system? </h3>
+                          </a>
+                        </div>  
+          <!-- Blog Post 2  -->
 
 
           </div>
