@@ -105,6 +105,18 @@
  
           <!-- Blog Post 1  -->
                         <div class="col-md-4 col-sm-6 col-xs-12">
+                          <a href="./blogs/van-racking-solutions-in-saudi-arabia-who-we-are-and-what-we-do.php"> 
+                            <figure>
+                              <img src="./images/blog/van-racking-solutions-in-saudi-arabia-who-we-are-and-what-we-do.webp" 
+                                   alt="blog image" class="img-responsive">
+                            </figure>
+                            <h3> Van Racking Solutions in Saudi Arabia: Who We Are and What We Do </h3>
+                          </a>
+                        </div>  
+          <!-- Blog Post 1  -->
+ 
+          <!-- Blog Post 1  -->
+                        <div class="col-md-4 col-sm-6 col-xs-12">
                           <a href="./blogs/how-a-van-racking-system-can-help-your-saudi-arabian-business-a-complete-guide.php"> 
                             <figure>
                               <img src="./images/blog/how-a-van-racking-system-can-help-your-saudi-arabian-business-a-complete-guide.webp" 
